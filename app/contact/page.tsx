@@ -156,8 +156,8 @@ export default function ContactPage() {
                 FIND ME
               </div>
 
-              {/* Box with Links */}
-              <div className="relative border border-slate-700/60 bg-[#0c071a]/80 backdrop-blur-md">
+              {/* Box with Links - Glassy transparent finish */}
+              <div className="relative border border-white/10 bg-[#0c071a]/35 backdrop-blur-lg shadow-[0_8px_32px_0_rgba(0,0,0,0.37)]">
                 
                 {/* Teal Badge: LINKS */}
                 <div className="absolute -top-3 left-4 lg:left-0 bg-[#2dd4bf] text-[#07040d] text-[10px] font-mono font-bold px-2 py-0.5 tracking-wider uppercase">
@@ -165,7 +165,7 @@ export default function ContactPage() {
                 </div>
 
                 {/* List of Links with Horizontal Dividers */}
-                <div className="divide-y divide-slate-800/80 pt-2">
+                <div className="divide-y divide-white/[0.08] pt-2">
                   {socialLinks.map((link, idx) => (
                     <div key={idx} className="group">
                       {link.isContactAction ? (
