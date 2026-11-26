@@ -14,13 +14,22 @@ export function ExperienceSection() {
   const [expData, setExpData] = useState<ExperienceData>({
     experiences_json: [
       {
-        role: 'Consultant – Associate Software Developer (On Contract)',
-        company: 'Enigma Solutions (Pvt) Ltd',
-        period: 'July 2025 - Present',
+        role: 'Founder',
+        company: 'AVIDZ Technologies (Startup) | https://avidz.lk',
+        period: 'Mar 2026 - Present',
         points: [
-          'Developing secure, highly available backend systems and APIs.',
-          'Collaborating with cross-functional teams to integrate software solutions.',
-          'Ensuring robust security practices across deployed applications.'
+          'Leading product architecture, AI-assisted cybersecurity tooling, and full-stack software engineering initiatives.',
+          'Designing and deploying scalable web applications and security automation solutions.'
+        ]
+      },
+      {
+        role: 'Intern Software Engineer',
+        company: 'Enigma Solutions (Pvt) Ltd',
+        period: 'Jul 2025 - Jul 2026',
+        points: [
+          'Engineered Yaloo, a full-stack digital gifting & QR redemption platform using Flutter, NestJS, MySQL, and Dialog Genie payment gateway.',
+          'Developed Edura, a production school ERP platform rolled out across 10 major schools in Mozambique using PHP (CodeIgniter), MySQL, and JavaScript.',
+          'Designed secure, highly available backend microservices, REST APIs, and multi-role web portals.'
         ]
       },
       {
@@ -28,12 +37,17 @@ export function ExperienceSection() {
         company: 'Vetgrow (Pvt) Ltd',
         period: 'Oct 2024 - Aug 2025',
         points: [
-          'Managed social media presence and online strategy.',
-          'Created technical content and engaged with the community.',
+          'Managed social media presence, digital campaigns, and online growth strategy.',
+          'Created technical content and engaged with the community.'
         ]
       }
     ],
     volunteering_json: [
+      {
+        role: 'Chairman',
+        org: 'IEEE RAS Student Branch Chapter, University of Jaffna',
+        period: 'Apr 2026 – Present'
+      },
       {
         role: 'Vice Chairman',
         org: 'IEEE RAS Student Branch Chapter, University of Jaffna',
@@ -57,9 +71,29 @@ export function ExperienceSection() {
     ],
     awards_json: [
       {
-        title: 'AlgoRhythm – Champions',
-        date: 'Jan 2025 / Jun 2024',
-        description: 'Secured the championship position in AlgoRhythm (Facebook).'
+        title: 'IEEE INSL 2026 – Quarter Finalists',
+        date: 'Sep 2026',
+        description: 'Reached the Quarter Finals in IEEE Innovation Nation Sri Lanka (INSL) 2026.'
+      },
+      {
+        title: 'SLIIT CyberShield 5.0 (CTF) – 2nd Runner Up',
+        date: 'Aug 2026',
+        description: 'Secured 2nd Runner Up in the SLIIT CyberShield 5.0 Capture The Flag cybersecurity competition.'
+      },
+      {
+        title: 'IIT Vectra (KOTH CTF) – Finalists',
+        date: 'Aug 2026',
+        description: 'Qualified as Finalists in the IIT Vectra King of the Hill Capture The Flag competition.'
+      },
+      {
+        title: 'Publication: Deep Learning Approaches for IoT Security Threat Detection',
+        date: 'Mar 2026',
+        description: 'T. Ali, Z. Khan, T. N. Khan, A. D. S. Witharana, and J. Iqbal, Spectrum of Engineering Sciences, vol. 4, no. 3, Mar. 2026.'
+      },
+      {
+        title: 'AlgoRhythm by CES, UOJ – Champions',
+        date: 'Jan 2025',
+        description: 'Secured the championship position in AlgoRhythm organized by CES, University of Jaffna.'
       }
     ]
   });
