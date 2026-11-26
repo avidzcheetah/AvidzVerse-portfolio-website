@@ -4,18 +4,18 @@ import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
-import { Github, Linkedin, Mail, Download, ChevronDown, Rocket } from 'lucide-react';
+import { Github, Linkedin, Mail, ChevronDown, Rocket, Youtube, MessageCircle, Facebook, Instagram } from 'lucide-react';
 import { getHeroData, HeroData } from '@/app/actions/hero';
 
 export function HeroSection() {
   const [heroData, setHeroData] = useState<HeroData>({
     title: 'AVIDU',
     subtitle: 'WITHARANA',
-    tagline: 'Computer Engineering Undergraduate',
-    description: 'Cybersecurity enthusiast with a passion for astronomy and computer engineering. Actively contributing to various organizations, showcasing a proactive approach to learning and implementing cybersecurity solutions.',
-    email: 'avidu.witharan@gmail.com',
+    tagline: 'Computer & Cybersecurity Engineer | Software Engineer',
+    description: 'Computer Engineering undergraduate with a passion for Cybersecurity, Artificial Intelligence, and Full-Stack Software Engineering. Founder of AVIDZ Technologies, building AI-driven security agents, resilient software systems, and scalable web architectures.',
+    email: 'avidu@pm.me',
     github_url: 'https://github.com/avidzcheetah',
-    linkedin_url: 'https://linkedin.com/in/avidz',
+    linkedin_url: 'https://www.linkedin.com/in/avidz/',
     cv_url: 'https://drive.google.com/uc?export=download&id=1YoLxQiwcBcME2xCFSWnE629HFxcXoSQB',
   });
 
@@ -110,19 +110,31 @@ export function HeroSection() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.4 }}
-              className="flex items-center justify-center lg:justify-start gap-6 pt-4"
+              className="flex items-center justify-center lg:justify-start gap-5 pt-4 flex-wrap"
             >
-              <a href={heroData.github_url} target="_blank" rel="noopener noreferrer" className="text-slate-400 hover:text-energy-blue transition-colors hover:scale-110 transform duration-300">
+              <a href={heroData.github_url} target="_blank" rel="noopener noreferrer" aria-label="GitHub" className="text-slate-400 hover:text-energy-blue transition-colors hover:scale-110 transform duration-300">
                 <Github className="w-6 h-6" />
                 <span className="sr-only">GitHub</span>
               </a>
-              <a href={heroData.linkedin_url} target="_blank" rel="noopener noreferrer" className="text-slate-400 hover:text-energy-blue transition-colors hover:scale-110 transform duration-300">
+              <a href={heroData.linkedin_url} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="text-slate-400 hover:text-energy-blue transition-colors hover:scale-110 transform duration-300">
                 <Linkedin className="w-6 h-6" />
                 <span className="sr-only">LinkedIn</span>
               </a>
-              <a href={heroData.cv_url} target="_blank" rel="noopener noreferrer" className="text-slate-400 hover:text-energy-blue transition-colors hover:scale-110 transform duration-300 flex items-center gap-2 text-sm uppercase tracking-wider font-display">
-                <Download className="w-5 h-5" />
-                <span>Decrypt CV</span>
+              <a href="https://www.youtube.com/@avidzlk" target="_blank" rel="noopener noreferrer" aria-label="YouTube" className="text-slate-400 hover:text-energy-blue transition-colors hover:scale-110 transform duration-300">
+                <Youtube className="w-6 h-6" />
+                <span className="sr-only">YouTube</span>
+              </a>
+              <a href="https://wa.me/94755786246" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" className="text-slate-400 hover:text-energy-blue transition-colors hover:scale-110 transform duration-300">
+                <MessageCircle className="w-6 h-6" />
+                <span className="sr-only">WhatsApp</span>
+              </a>
+              <a href="https://www.facebook.com/avidzxv" target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="text-slate-400 hover:text-energy-blue transition-colors hover:scale-110 transform duration-300">
+                <Facebook className="w-6 h-6" />
+                <span className="sr-only">Facebook</span>
+              </a>
+              <a href="https://www.instagram.com/avidz_cheetah/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="text-slate-400 hover:text-energy-blue transition-colors hover:scale-110 transform duration-300">
+                <Instagram className="w-6 h-6" />
+                <span className="sr-only">Instagram</span>
               </a>
             </motion.div>
           </div>
@@ -158,7 +170,7 @@ export function HeroSection() {
             <div className="relative z-20 w-64 h-64 rounded-full p-2 bg-gradient-to-tr from-energy-blue/20 to-energy-violet/20 backdrop-blur-sm border border-energy-blue/30 shadow-[0_0_50px_rgba(102,252,241,0.2)]">
               <div className="w-full h-full rounded-full overflow-hidden bg-space-800 relative z-30">
                 <img
-                  src="https://i.postimg.cc/T2HH4XGD/552148651-18419174269104474-5509321560574648050-n-1.jpg"
+                  src="/avidu-hero.jpg"
                   alt="Avidu Witharana"
                   className="w-full h-full object-cover mix-blend-luminosity hover:mix-blend-normal transition-all duration-700 opacity-90"
                 />
