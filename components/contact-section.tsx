@@ -74,17 +74,17 @@ export function ContactSection() {
                     <Fingerprint className="w-4 h-4" /> Identity Verified
                   </h3>
                   <p className="text-xl font-bold text-slate-200">Avidu Witharana</p>
-                  <p className="text-sm text-slate-400 mt-1">Cybersecurity Engineer</p>
+                  <p className="text-sm text-slate-400 mt-1">Computer &amp; Cybersecurity Engineer</p>
                 </div>
 
                 <div className="space-y-4">
-                  <a href={`mailto:${heroData?.email || 'avidu.witharan@gmail.com'}`} className="flex items-center gap-4 text-slate-300 hover:text-energy-teal transition-colors group p-3 rounded bg-space-900/50 border border-space-700 hover:border-energy-teal/50">
+                  <a href={`mailto:${heroData?.email || 'avidu@pm.me'}`} className="flex items-center gap-4 text-slate-300 hover:text-energy-teal transition-colors group p-3 rounded bg-space-900/50 border border-space-700 hover:border-energy-teal/50">
                     <div className="p-2 rounded bg-space-800 group-hover:bg-energy-teal/20 transition-colors">
                       <Mail className="w-5 h-5" />
                     </div>
                     <div>
                       <p className="text-xs font-display uppercase tracking-widest text-slate-500 mb-1">Primary Channel</p>
-                      <p className="font-sans text-sm break-all">{heroData?.email || 'avidu.witharan@gmail.com'}</p>
+                      <p className="font-sans text-sm break-all">{heroData?.email || 'avidu@pm.me'}</p>
                     </div>
                   </a>
                   

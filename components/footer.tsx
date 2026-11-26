@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useState, useEffect } from 'react';
-import { Github, Linkedin, ExternalLink } from 'lucide-react';
+import { Github, Linkedin, Youtube, MessageCircle } from 'lucide-react';
 import { getHeroData, HeroData } from '@/app/actions/hero';
 
 export function Footer() {
@@ -41,28 +41,27 @@ export function Footer() {
           </div>
 
           {/* Links */}
-          <div className="flex justify-center gap-6">
-            {heroData?.github_url && (
-              <a href={heroData.github_url} target="_blank" rel="noopener noreferrer" className="text-slate-500 hover:text-energy-blue transition-colors group">
-                <div className="p-2 rounded bg-space-800 border border-space-700 group-hover:border-energy-blue/50 group-hover:bg-energy-blue/10 transition-all">
-                  <Github className="w-5 h-5" />
-                </div>
-              </a>
-            )}
-            {heroData?.linkedin_url && (
-              <a href={heroData.linkedin_url} target="_blank" rel="noopener noreferrer" className="text-slate-500 hover:text-energy-blue transition-colors group">
-                <div className="p-2 rounded bg-space-800 border border-space-700 group-hover:border-energy-blue/50 group-hover:bg-energy-blue/10 transition-all">
-                  <Linkedin className="w-5 h-5" />
-                </div>
-              </a>
-            )}
-            {heroData?.cv_url && (
-              <a href={heroData.cv_url} target="_blank" rel="noopener noreferrer" className="text-slate-500 hover:text-energy-blue transition-colors group">
-                <div className="p-2 rounded bg-space-800 border border-space-700 group-hover:border-energy-blue/50 group-hover:bg-energy-blue/10 transition-all">
-                  <ExternalLink className="w-5 h-5" />
-                </div>
-              </a>
-            )}
+          <div className="flex justify-center gap-4">
+            <a href={heroData?.github_url || 'https://github.com/avidzcheetah'} target="_blank" rel="noopener noreferrer" aria-label="GitHub" className="text-slate-500 hover:text-energy-blue transition-colors group">
+              <div className="p-2 rounded bg-space-800 border border-space-700 group-hover:border-energy-blue/50 group-hover:bg-energy-blue/10 transition-all">
+                <Github className="w-5 h-5" />
+              </div>
+            </a>
+            <a href={heroData?.linkedin_url || 'https://www.linkedin.com/in/avidz/'} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="text-slate-500 hover:text-energy-blue transition-colors group">
+              <div className="p-2 rounded bg-space-800 border border-space-700 group-hover:border-energy-blue/50 group-hover:bg-energy-blue/10 transition-all">
+                <Linkedin className="w-5 h-5" />
+              </div>
+            </a>
+            <a href="https://www.youtube.com/@avidzlk" target="_blank" rel="noopener noreferrer" aria-label="YouTube" className="text-slate-500 hover:text-energy-blue transition-colors group">
+              <div className="p-2 rounded bg-space-800 border border-space-700 group-hover:border-energy-blue/50 group-hover:bg-energy-blue/10 transition-all">
+                <Youtube className="w-5 h-5" />
+              </div>
+            </a>
+            <a href="https://wa.me/94755786246" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" className="text-slate-500 hover:text-energy-blue transition-colors group">
+              <div className="p-2 rounded bg-space-800 border border-space-700 group-hover:border-energy-blue/50 group-hover:bg-energy-blue/10 transition-all">
+                <MessageCircle className="w-5 h-5" />
+              </div>
+            </a>
           </div>
 
           {/* Copyright */}
