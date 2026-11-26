@@ -10,7 +10,7 @@ export function AboutSection() {
   const isInView = useInView(containerRef, { once: true, margin: "-100px" });
 
   const [aboutData, setAboutData] = useState<AboutData>({
-    description: 'Cybersecurity enthusiast with a passion for astronomy and computer engineering. Currently pursuing dual degrees. Highly motivated to apply technical knowledge to enhance security frameworks, develop innovative systems, and explore interdisciplinary opportunities between technology and science.',
+    description: 'Computer Engineering undergraduate at the University of Jaffna with a passion for Cybersecurity, Artificial Intelligence, and Full-Stack Software Engineering. Recently completed a BSc in Information Technology and Cyber Security (PSB University, Cambodia). Founder of AVIDZ Technologies and Intern Software Engineer at Enigma Solutions (Pvt) Ltd, actively building AI-driven security frameworks and scalable software systems.',
     education_json: [
       {
         degree: 'BSc. Engineering (Hons.) in Computer Engineering',
@@ -19,15 +19,20 @@ export function AboutSection() {
       },
       {
         degree: 'BSc. Information Technology and Cyber Security',
-        institution: 'PSB University Cambodia',
+        institution: 'PSB University, Cambodia (via SITC Campus, Sri Lanka)',
         period: 'Sep 2023 - Feb 2026',
       },
     ],
     roles_json: [
       {
-        title: 'Associate Software Developer (On Contract)',
+        title: 'Founder',
+        org: 'AVIDZ Technologies (Startup)',
+        period: 'Mar 2026 - Present',
+      },
+      {
+        title: 'Intern Software Engineer',
         org: 'Enigma Solutions (Pvt) Ltd',
-        period: 'July 2025 - Present',
+        period: 'Jul 2025 - Jul 2026',
       },
       {
         title: 'Social Media Executive (Part-Time)',
@@ -58,7 +63,7 @@ export function AboutSection() {
         >
           <div>
             <h2 className="text-3xl md:text-5xl font-display font-light text-slate-200 tracking-wider">
-              DOSSIER <span className="text-energy-blue font-bold">///</span>
+              DOSSIER <span className="text-energy-blue font-bold">{'///'}</span>
             </h2>
             <p className="text-slate-500 font-display mt-2 tracking-widest uppercase text-sm">Subject: Avidu Witharana</p>
           </div>
@@ -83,7 +88,7 @@ export function AboutSection() {
                 <h3 className="text-xl font-display tracking-wider text-slate-200 uppercase">Primary Directive</h3>
               </div>
               <p className="text-slate-400 leading-relaxed font-sans text-sm">
-                "Currently working on combining AI and CySec for a secure cyberspace."
+                &ldquo;Currently working on combining AI and CySec for a secure cyberspace.&rdquo;
               </p>
               <div className="mt-6 flex flex-wrap gap-2">
                 {['AI Innovation', 'Cybersecurity', 'Research', 'Leadership'].map((tag) => (
