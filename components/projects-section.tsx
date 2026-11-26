@@ -20,14 +20,80 @@ export function ProjectsSection() {
 
   const [projectsList, setProjectsList] = useState<ProjectItem[]>([
     {
-      title: 'JamHub',
+      title: 'Majo Engineering – Business Website',
       category: ['web'],
-      description: 'Real-time Collaborative Music Platform.',
-      longDescription: 'Developed a web platform that enables real-time collaborative music sessions where multiple users can create or join jam rooms and play virtual instruments together with low latency audio interaction using WebAudio, WebSockets, TypeScript, and modern web technologies.',
-      techStack: ['TypeScript', 'WebAudio', 'WebSockets', 'React'],
-      githubUrl: 'https://github.com/avidzcheetah/JamHub',
-      liveUrl: 'https://jamhub.vercel.app',
-      status: 'July 2025 - Present',
+      description: 'Multi-page construction firm website with portfolio & WhatsApp integration.',
+      longDescription: 'Built a multi-page website for a construction firm, including service listings, a project portfolio, FAQs, and WhatsApp-integrated inquiry and emergency contact features.',
+      techStack: ['Web Development', 'Responsive UI', 'WhatsApp Integration'],
+      githubUrl: '',
+      liveUrl: 'https://majoengineering.lk',
+      status: 'Jun 2026',
+      color: 'energy-blue'
+    },
+    {
+      title: 'AI-BusBook – Bus Travel Aggregator',
+      category: ['web', 'ai'],
+      description: 'AI-assisted bus ticket search & route ranking platform for Sri Lanka.',
+      longDescription: 'Built an AI-assisted bus ticket search platform for Sri Lanka. Aggregates schedules from multiple providers and uses natural-language query parsing to rank routes by cost and travel time.',
+      techStack: ['Next.js', 'Supabase', 'PostgreSQL', 'AI Parsing'],
+      githubUrl: '',
+      liveUrl: 'https://busbook.site',
+      status: 'Mar 2026',
+      color: 'energy-violet'
+    },
+    {
+      title: 'Jayaweera Tyre Traders – Product Catalogue',
+      category: ['web'],
+      description: 'Product catalogue for 20+ tyre brands with vehicle-based recommendations.',
+      longDescription: 'Built a product catalogue for a tyre distributor representing more than 20 brands, including a vehicle-based tyre recommendation tool and an inquiry form.',
+      techStack: ['Cloudflare Workers', 'Web Development', 'Recommendation Tool'],
+      githubUrl: '',
+      liveUrl: 'https://avidz.lk',
+      status: 'Ongoing',
+      color: 'energy-teal'
+    },
+    {
+      title: 'Yash Blooms & Threads – E-commerce Catalogue',
+      category: ['web'],
+      description: 'Categorised e-commerce catalogue with image galleries & WhatsApp integration.',
+      longDescription: 'Built an e-commerce catalogue with categorised product browsing, image-optimised galleries, and Facebook and WhatsApp integration.',
+      techStack: ['Next.js', 'Image Optimization', 'WhatsApp Integration'],
+      githubUrl: '',
+      liveUrl: 'https://avidz.lk',
+      status: 'Ongoing',
+      color: 'energy-gold'
+    },
+    {
+      title: 'Transformer-Based Cyber Response Agent',
+      category: ['ai', 'cyber'],
+      description: 'Optimizing Cyber Security Response Actions using SecBERT & PPO (Final Year Research).',
+      longDescription: 'Researching a transformer-based intelligent agent that combines SecBERT context encoding with Proximal Policy Optimization (PPO) reinforcement learning to optimize automated cybersecurity incident response decisions across five MITRE ATT&CK tactic categories. Processes multi-source SIEM, endpoint, and network telemetry in a simulated SOC environment and evaluates against rule-based SOAR, DQN, and LLM-only baselines using MTTR, containment success rate, and false positive rate.',
+      techStack: ['SecBERT', 'PPO', 'PyTorch', 'MITRE ATT&CK', 'SIEM'],
+      githubUrl: 'https://github.com/avidzcheetah',
+      liveUrl: '',
+      status: 'Jan 2026 - Present',
+      color: 'energy-violet'
+    },
+    {
+      title: 'AI Web Crawler & Vulnerability Scanner v2.0',
+      category: ['cyber', 'ai'],
+      description: 'Playwright & AI-powered web security scanner for SQLi, XSS, and CSP issues.',
+      longDescription: 'Originally developed as a Bash script to crawl webpages and detect insecure forms, external script loading, and missing Content Security Policies. Rebuilt into a Python tool using Playwright, enabling it to scan modern JavaScript-heavy websites and detect vulnerabilities like SQLi, XSS, and insecure forms, with AI-assisted validation to reduce false positives.',
+      techStack: ['Python', 'Playwright', 'Bash', 'AI Validation', 'Web Security'],
+      githubUrl: 'https://github.com/avidzcheetah',
+      liveUrl: '',
+      status: 'Mar 2026',
+      color: 'energy-teal'
+    },
+    {
+      title: 'CVE Triage & Patch Recommendation Agent',
+      category: ['ai', 'cyber'],
+      description: 'AI-driven vulnerability ingestion, prioritization, and patch recommendation.',
+      longDescription: 'Developed an AI-driven agent that ingests CVE data from NVD, Nessus, and Shodan, normalizes and prioritizes vulnerabilities, and generates actionable patch recommendations. Secured the workflow with input validation, sandboxing, and rate limiting.',
+      techStack: ['Python', 'NVD', 'Nessus', 'Shodan', 'AI Agents'],
+      githubUrl: 'https://github.com/avidzcheetah',
+      liveUrl: '',
+      status: 'Jul 2026',
       color: 'energy-blue'
     },
     {
@@ -35,76 +101,87 @@ export function ProjectsSection() {
       category: ['ai', 'cyber'],
       description: 'Real-time Machine Learning Intrusion Detection System.',
       longDescription: 'Developed a real-time network intrusion detection system that combines Supervised (Random Forest) and Unsupervised (Autoencoder) machine learning to detect both known and zero-day attacks. Features live packet capture, real-time classification, and explainable AI visualization.',
-      techStack: ['Python', 'Random Forest', 'Autoencoder', 'Network Security'],
+      techStack: ['Python', 'Random Forest', 'Autoencoder', 'Explainable AI'],
       githubUrl: 'https://github.com/avidzcheetah',
       liveUrl: '',
       status: 'Dec 2025 - Feb 2026',
       color: 'energy-violet'
     },
     {
-      title: 'EngNext',
+      title: 'Yaloo – Digital Gift Card Platform',
       category: ['web'],
-      description: 'Career Platform connecting engineering graduates with companies.',
-      longDescription: 'Developed a platform connecting engineering graduates with companies, enabling profile creation, job applications, and recruitment management through student, company, and admin dashboards for streamlined hiring.',
-      techStack: ['Next.js', 'React', 'TypeScript', 'Node.js'],
-      githubUrl: 'https://github.com/avidzcheetah',
+      description: 'Full-stack digital gifting & QR redemption platform (Enigma Solutions).',
+      longDescription: 'Developed a full-stack digital gifting solution that digitizes retail voucher sharing and in-store QR redemption for major brands across Sri Lanka. Built responsive user interfaces with Flutter supporting Sinhala, Tamil, and English, designed scalable domain microservices using NestJS and MySQL, and integrated Dialog Genie payment gateway for seamless LKR checkouts.',
+      techStack: ['Flutter', 'NestJS', 'MySQL', 'Dialog Genie', 'Microservices'],
+      githubUrl: '',
       liveUrl: '',
-      status: 'Aug 2025 - Oct 2026',
-      color: 'energy-teal'
+      status: 'Sep 2025',
+      color: 'energy-gold'
     },
     {
-      title: 'AvidzVerse Portfolio',
+      title: 'Edura – School Management & ERP Platform',
       category: ['web'],
-      description: 'Modern personal portfolio website.',
-      longDescription: 'Developed a modern personal portfolio website using React, TypeScript, HTML, and CSS to present bio, skills, and project showcase with a responsive, mobile friendly interface, fast load times, an integrated contact form, and direct links to GitHub, LinkedIn, and other social profiles.',
-      techStack: ['React', 'TypeScript', 'HTML', 'CSS', 'Tailwind'],
-      githubUrl: 'https://github.com/avidzcheetah/AvidzVerse-portfolio-website',
-      liveUrl: 'https://avidzverse.vercel.app',
-      status: 'Jun 2025',
+      description: 'Production school ERP platform across 10 major schools in Mozambique.',
+      longDescription: 'Engineered and deployed a production school ERP platform rolled out across 10 major schools in Mozambique (associated with Enigma Solutions). Built automated grading workflows, fee tracking, biometric attendance, and multi-role portals (Admin/Teacher/Student) using PHP (CodeIgniter), MySQL, JavaScript, and Bootstrap.',
+      techStack: ['PHP', 'CodeIgniter', 'MySQL', 'JavaScript', 'Bootstrap'],
+      githubUrl: '',
+      liveUrl: '',
+      status: 'Oct 2025',
       color: 'energy-blue'
     },
     {
-      title: 'Lab Rescheduling System',
+      title: 'JamHub',
+      category: ['web'],
+      description: 'Real-time Collaborative Music Platform.',
+      longDescription: 'Developed a web platform that enables real-time collaborative music sessions where multiple users can create or join jam rooms and play virtual instruments together with low-latency audio interaction using WebAudio API, WebSockets, TypeScript, and React.',
+      techStack: ['TypeScript', 'WebAudio', 'WebSockets', 'React'],
+      githubUrl: 'https://github.com/avidzcheetah/JamHub',
+      liveUrl: '',
+      status: 'Feb 2026',
+      color: 'energy-teal'
+    },
+    {
+      title: 'EngNext',
+      category: ['web'],
+      description: 'Campus Recruitment & Talent Acquisition Platform.',
+      longDescription: 'Architected and maintained a production recruitment platform live for 2 years as the official portal for university Career Fairs (2025 & 2026). Developed role-based dashboards for students, companies, and admins to streamline job applications, screening, and candidate pipelines using React.js, Node.js, and MongoDB.',
+      techStack: ['React.js', 'Node.js', 'MongoDB', 'REST APIs'],
+      githubUrl: 'https://github.com/avidzcheetah/EngNext',
+      liveUrl: '',
+      status: 'Aug 2025 - Aug 2026',
+      color: 'energy-blue'
+    },
+    {
+      title: '5G Network Slicing Performance Simulator',
+      category: ['cyber'],
+      description: 'Interactive MATLAB-based 5G network slicing & scheduling simulator.',
+      longDescription: 'Developed a MATLAB-based 5G network slicing simulator with an interactive graphical interface for configuring traffic scenarios, comparing scheduling algorithms, dynamically allocating network resources, and visualizing key performance metrics including throughput, latency, packet loss, and resource utilization.',
+      techStack: ['MATLAB', '5G Networking', 'Simulation', 'GUI'],
+      githubUrl: 'https://github.com/avidzcheetah',
+      liveUrl: '',
+      status: 'Jul 2026',
+      color: 'energy-gold'
+    },
+    {
+      title: 'VLAN-Based Campus Network Design',
+      category: ['cyber'],
+      description: 'Layer 3 VLAN-segmented network architecture for 700+ devices.',
+      longDescription: 'Architected and simulated a VLAN-segmented Layer 3 network for a university campus spanning 6 departments and 700+ devices, implementing subnetting, inter-VLAN routing, trunking, and QoS to optimize security and traffic flow—validated through connectivity and routing tests, with headroom for 30% device growth.',
+      techStack: ['Cisco Packet Tracer', 'VLAN', 'QoS', 'Layer 3 Switching'],
+      githubUrl: 'https://github.com/avidzcheetah',
+      liveUrl: '',
+      status: 'Feb 2025',
+      color: 'energy-teal'
+    },
+    {
+      title: 'Lab Rescheduling Management System',
       category: ['web'],
       description: 'Web-based lab rescheduling system for the Faculty of Engineering.',
-      longDescription: 'Developed a web-based lab rescheduling system for the Faculty of Engineering, University of Jaffna with request and approval workflows, automated email notifications, real time tracking, attendance logging, and role-based dashboards.',
+      longDescription: 'Developed a web-based lab rescheduling system for the Faculty of Engineering, University of Jaffna with request and approval workflows, automated email notifications, real-time tracking, attendance logging, and role-based dashboards using React.js, Next.js, PHP, MySQL, Tailwind CSS, and EmailJS.',
       techStack: ['React.js', 'Next.js', 'PHP', 'MySQL', 'Tailwind CSS', 'EmailJS'],
       githubUrl: 'https://github.com/avidzcheetah',
       liveUrl: '',
       status: 'Jun 2025',
-      color: 'energy-gold'
-    },
-    {
-      title: 'Mew',
-      category: ['ai'],
-      description: 'Real-time AI Chatbot integrating OpenAI and Gemini.',
-      longDescription: 'Developed Mew, a real time AI chatbot built with React that integrates OpenAI ChatGPT and Google Gemini AI, with message streaming, auto resizable input, auto scrolling, Markdown formatting, dark mode, and loading indicators.',
-      techStack: ['React', 'JavaScript', 'CSS', 'OpenAI API', 'Gemini API'],
-      githubUrl: 'https://github.com/avidzcheetah',
-      liveUrl: 'https://mew.vercel.app',
-      status: 'Nov 2024 - Dec 2024',
-      color: 'energy-violet'
-    },
-    {
-      title: 'Crawler',
-      category: ['cyber'],
-      description: 'Bash Web Crawler and Vulnerability Checker.',
-      longDescription: 'Developed a Bash script to crawl webpages, extract key content such as headings, paragraphs, and links, and detect security issues including insecure forms, external script loading, and missing Content Security Policies.',
-      techStack: ['Bash', 'Linux', 'Web Security'],
-      githubUrl: 'https://github.com/avidzcheetah',
-      liveUrl: '',
-      status: 'Oct 2024',
-      color: 'energy-teal'
-    },
-    {
-      title: 'RepoSpector',
-      category: ['cyber'],
-      description: 'GitHub Repository Analysis Tool.',
-      longDescription: 'Developed a Python based tool using the GitHub API to analyze repositories by reviewing documentation, open issues, pull requests, dependencies, security, and licensing, with automated issue creation for critical problems.',
-      techStack: ['Python', 'GitHub API', 'JSON', 'Automation'],
-      githubUrl: 'https://github.com/avidzcheetah',
-      liveUrl: '',
-      status: 'Dec 2024',
       color: 'energy-gold'
     }
   ]);
@@ -219,6 +296,36 @@ export function ProjectsSection() {
                       </span>
                     )}
                   </div>
+
+                  {/* Card Quick Action Links */}
+                  {(project.liveUrl || project.githubUrl) && (
+                    <div className="flex items-center gap-2 mt-4 pt-3 border-t border-space-700/40">
+                      {project.liveUrl && (
+                        <a
+                          href={project.liveUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          onClick={(e) => e.stopPropagation()}
+                          className={`inline-flex items-center gap-1.5 text-xs font-display tracking-wider uppercase px-3 py-1.5 rounded bg-${project.color}/10 text-${project.color} border border-${project.color}/30 hover:bg-${project.color}/20 transition-colors`}
+                        >
+                          <ExternalLink className="w-3.5 h-3.5" />
+                          Live Demo
+                        </a>
+                      )}
+                      {project.githubUrl && (
+                        <a
+                          href={project.githubUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          onClick={(e) => e.stopPropagation()}
+                          className="inline-flex items-center gap-1.5 text-xs font-display tracking-wider uppercase px-3 py-1.5 rounded bg-space-800 text-slate-300 border border-space-700 hover:border-slate-500 hover:text-white transition-colors"
+                        >
+                          <Github className="w-3.5 h-3.5" />
+                          GitHub
+                        </a>
+                      )}
+                    </div>
+                  )}
                 </div>
                 
                 {/* Decorative bottom bar */}
