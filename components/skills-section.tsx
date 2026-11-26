@@ -13,68 +13,72 @@ export function SkillsSection() {
   const [skillsData, setSkillsData] = useState<SkillsData>({
     categories_json: [
       {
-        domain: 'Cybersecurity & Web',
+        domain: 'Cybersecurity & AppSec',
         iconName: 'Shield',
         color: 'border-energy-blue',
         textColor: 'text-energy-blue',
         nodes: [
-          { name: 'Vulnerability Analysis', level: 85 },
-          { name: 'Web Security', level: 88 },
-          { name: 'Penetration Testing', level: 80 },
+          { name: 'Vulnerability Analysis & PenTesting', level: 90 },
+          { name: 'OWASP Top 10 (SQLi, XSS, SSRF, CSRF)', level: 88 },
+          { name: 'SOC Operations, IDS & MITRE ATT&CK', level: 86 },
+          { name: 'CVE Triage, API Security & JWT Hardening', level: 85 },
         ]
       },
       {
-        domain: 'Machine Learning & AI',
+        domain: 'AI4Sec & Machine Learning',
         iconName: 'Network',
         color: 'border-energy-violet',
         textColor: 'text-energy-violet',
         nodes: [
-          { name: 'Large Language Models (LLMs)', level: 85 },
-          { name: 'AI Chatbots', level: 90 },
-          { name: 'ChatGPT / Gemini AI', level: 88 },
+          { name: 'PyTorch, Scikit-learn & Transformers (SecBERT)', level: 88 },
+          { name: 'Reinforcement Learning (PPO, DQN)', level: 85 },
+          { name: 'Anomaly Detection (Random Forest, Autoencoders)', level: 86 },
+          { name: 'Autonomous Incident Triage & SOAR Playbooks', level: 85 },
         ]
       },
       {
-        domain: 'Programming Languages',
+        domain: 'Security Tools & Networking',
         iconName: 'Terminal',
         color: 'border-energy-teal',
         textColor: 'text-energy-teal',
         nodes: [
-          { name: 'Java / Python', level: 90 },
-          { name: 'JavaScript / Bash', level: 85 },
-          { name: 'C++', level: 80 },
+          { name: 'Burp Suite, Metasploit, Wazuh, Zeek, OSQuery', level: 85 },
+          { name: 'MITRE Caldera & Wireshark', level: 84 },
+          { name: 'VLANs, Inter-VLAN Routing, QoS & Subnetting', level: 88 },
+          { name: 'Cisco Packet Tracer & Layer 3 Switching', level: 86 },
         ]
       },
       {
-        domain: 'Web Development',
+        domain: 'Full-Stack & Mobile Dev',
         iconName: 'Code2',
         color: 'border-energy-gold',
         textColor: 'text-energy-gold',
         nodes: [
-          { name: 'React / Next.js', level: 85 },
-          { name: 'HTML / CSS / Tailwind', level: 95 },
-          { name: 'TypeScript / JavaScript', level: 88 }
+          { name: 'React.js, Next.js, TypeScript, Tailwind CSS', level: 92 },
+          { name: 'Node.js, Express.js, NestJS, Django, PHP', level: 86 },
+          { name: 'Flutter (Mobile) & WebSockets / WebAudio', level: 85 },
+          { name: 'MySQL, PostgreSQL, MongoDB, Supabase, Firebase', level: 88 },
         ]
       },
       {
-        domain: 'Embedded Systems & IoT',
+        domain: 'Programming & Embedded',
         iconName: 'Cpu',
         color: 'border-energy-blue',
         textColor: 'text-energy-blue',
         nodes: [
-          { name: 'Arduino Prog.', level: 88 },
-          { name: 'Automation', level: 82 },
-          { name: 'Microcontrollers', level: 80 },
+          { name: 'Python, Bash, Java, C++, C', level: 90 },
+          { name: 'JavaScript, TypeScript, PHP, SQL, MATLAB', level: 88 },
+          { name: 'ESP32, Arduino, ATmega328P & Embedded C/C++', level: 82 },
         ]
       },
       {
-        domain: 'Tools & Frameworks',
-        iconName: 'Terminal',
-        color: 'border-energy-blue',
-        textColor: 'text-energy-blue',
+        domain: 'Cloud, DevOps & Platforms',
+        iconName: 'Database',
+        color: 'border-energy-violet',
+        textColor: 'text-energy-violet',
         nodes: [
-          { name: 'Git / VS Code / Android Studio', level: 90 },
-          { name: 'Linux', level: 85 },
+          { name: 'Linux, Git, GitHub, VS Code', level: 92 },
+          { name: 'Vercel, Firebase, Cloudflare Workers', level: 88 },
         ]
       }
     ]
