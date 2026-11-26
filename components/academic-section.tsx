@@ -19,18 +19,18 @@ export function AcademicSection() {
         status: 'In Progress',
         color: 'energy-blue',
         details: [
-          'Specializing in Software Engineering and Hardware Integration.',
-          'Core coursework: Data Structures, Algorithms, Computer Architecture.'
+          'Specializing in Software Engineering, Computer Architecture, and AI/Security Systems.',
+          'Final Year Research: Optimizing Cyber Security Response Actions using a Transformer-Based Agent (SecBERT + PPO).'
         ]
       },
       {
         title: 'BSc. Information Technology and Cyber Security',
-        institution: 'PSB University Cambodia',
+        institution: 'PSB University, Cambodia (via SITC Campus)',
         period: 'Sep 2023 - Feb 2026',
-        status: 'In Progress',
+        status: 'Completed',
         color: 'energy-violet',
         details: [
-          'Focus on Network Security, Cryptography, and Ethical Hacking.',
+          'Focused on Network Security, Cryptography, Application Security, and Ethical Hacking.',
           'Practical labs simulating real-world cyber attack and defense scenarios.',
           'Dual-degree concurrent enrollment.'
         ]
@@ -38,17 +38,80 @@ export function AcademicSection() {
     ],
     diplomas_json: [
       {
+        title: 'The CORE (Certified Cybersecurity Foundations)',
+        institution: 'Cybersecurity Certification',
+        period: 'Aug 2026',
+        status: 'Valid',
+        color: 'energy-blue'
+      },
+      {
+        title: 'Google Cybersecurity Professional',
+        institution: 'Google',
+        period: 'Aug 2026',
+        status: 'Valid',
+        color: 'energy-violet'
+      },
+      {
         title: 'Cyber Threat Intelligence 101',
         institution: 'arcX',
-        period: 'Certification',
+        period: 'Jan 2025',
         status: 'Valid',
         color: 'energy-teal'
       },
       {
         title: 'Ethical Hacking Essentials (EHE)',
         institution: 'EC-Council',
-        period: 'Certification',
+        period: 'Jun 2024',
         status: 'Valid',
+        color: 'energy-gold'
+      },
+      {
+        title: 'Diploma in English',
+        institution: 'SITC Campus',
+        period: '2024',
+        status: 'Valid',
+        color: 'energy-blue'
+      },
+      {
+        title: 'Diploma in Information Technology',
+        institution: 'SITC Campus',
+        period: '2023',
+        status: 'Valid',
+        color: 'energy-teal'
+      },
+      {
+        title: 'Diploma in Cyber Security',
+        institution: 'London School of Business & Social Sciences',
+        period: '2023',
+        status: 'Valid',
+        color: 'energy-violet'
+      },
+      {
+        title: 'Diploma in Psychology and Counselling',
+        institution: 'SITC Campus',
+        period: '2022',
+        status: 'Valid',
+        color: 'energy-gold'
+      },
+      {
+        title: 'Advanced Certificate in ICT',
+        institution: 'BCI Campus',
+        period: '2022',
+        status: 'Valid',
+        color: 'energy-blue'
+      },
+      {
+        title: 'G.C.E. Advanced Level (Maths - B, Physics - B, Chemistry - B)',
+        institution: 'St. Joseph Vaz College, Wennappuwa',
+        period: '2021',
+        status: 'Completed',
+        color: 'energy-teal'
+      },
+      {
+        title: 'G.C.E. Ordinary Level (9As incl. ICT, Commerce & English Lit.)',
+        institution: 'St. Joseph Vaz College, Wennappuwa',
+        period: '2018',
+        status: 'Completed',
         color: 'energy-gold'
       }
     ]

@@ -123,6 +123,36 @@ export default function CertificationsPage() {
       imageUrl: 'YOUR_GOOGLE_DRIVE_URL_HERE',
       skills: ['Research Methodologies', 'Phenomenological Analysis', 'Theoretical Research'],
     },
+    {
+      id: '9',
+      title: 'The CORE (Certified Cybersecurity Foundations)',
+      institution: 'Cybersecurity Certification',
+      date: 'Aug 2026',
+      description: 'Foundational cybersecurity certification covering core security principles, threat landscape, and defensive operations.',
+      category: 'Certificate',
+      imageUrl: 'YOUR_GOOGLE_DRIVE_URL_HERE',
+      skills: ['Cybersecurity Foundations', 'Risk Management', 'Defensive Security'],
+    },
+    {
+      id: '10',
+      title: 'Cyber Threat Intelligence 101',
+      institution: 'arcX',
+      date: 'Jan 2025',
+      description: 'Introductory certification in cyber threat intelligence, threat actor analysis, MITRE ATT&CK, and intelligence lifecycles.',
+      category: 'Certificate',
+      imageUrl: 'YOUR_GOOGLE_DRIVE_URL_HERE',
+      skills: ['Threat Intelligence', 'MITRE ATT&CK', 'SOC Operations'],
+    },
+    {
+      id: '11',
+      title: 'Google Cybersecurity Professional',
+      institution: 'Google',
+      date: 'Aug 2026',
+      description: 'Comprehensive industry-recognized professional certificate covering Python, Linux, SQL, SIEM tools, and incident response.',
+      category: 'Certificate',
+      imageUrl: 'YOUR_GOOGLE_DRIVE_URL_HERE',
+      skills: ['SIEM', 'Linux', 'Python', 'Incident Response'],
+    },
   ];
 
   const categories = ['All', ...Array.from(new Set(certificates.map(cert => cert.category)))];
