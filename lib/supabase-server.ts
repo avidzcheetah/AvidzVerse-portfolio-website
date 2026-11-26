@@ -12,7 +12,11 @@ export const supabaseAdmin = createClient(supabaseUrl, supabaseServiceKey, {
   },
   global: {
     fetch: (url, options) => {
-      return fetch(url, { ...options, cache: 'no-store' });
+      return fetch(url, {
+        ...options,
+        cache: 'no-store',
+        signal: options?.signal ?? AbortSignal.timeout(2000),
+      });
     }
   }
 });
